@@ -1,33 +1,48 @@
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/375230874?s=200&amp;v=4" width="100" alt="MellTok">
-</p>
-
-<h1 align="center">MellTok</h1>
-<p align="center"><b>Твои видео. Твоя лента. Твоя библиотека.</b></p>
-
-<p align="center">
-  <a href="https://github.com/MellTok/MellTok"><img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub проекта"></a>
-  <a href="https://t.me/MellTokMellTok"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Новости MellTok в Telegram"></a>
-  <a href="https://github.com/MellTok/MellTok/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-d92e36?style=for-the-badge" alt="Выпуск 1.0.0"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
+    <img alt="MellTok — твои видео, твоя лента, твоя библиотека" src="banner-dark.png" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MellTok/MellTok/actions/workflows/build.yml"><img src="https://github.com/MellTok/MellTok/actions/workflows/build.yml/badge.svg?branch=main" alt="Проверки сборки"></a>
+  <a href="https://github.com/MellTok/MellTok"><img src="button-source.svg" alt="Исходный код" height="42"></a>
+  <a href="https://t.me/MellTokMellTok"><img src="button-telegram.svg" alt="Telegram" height="42"></a>
+  <img src="button-site.svg" alt="Сайт — скоро" height="42">
 </p>
-
----
-
-### О проекте
-
-MellTok — личная видеоплатформа, которая объединяет короткие видео в удобную медиатеку. Смотрите ролики в вертикальной ленте, находите интересные моменты и возвращайтесь к любимым видео.
 
 <p align="center">
-  <img src="desktop-red.png" width="600" alt="Лента MellTok на компьютере">
-  <img src="mobile-red.png" width="173" alt="Shorts на телефоне">
+  <a href="https://github.com/MellTok/MellTok/stargazers"><img src="https://img.shields.io/github/stars/MellTok/MellTok?style=flat-square&amp;label=Stars&amp;color=cf3048" alt="Звёзды GitHub"></a>
+  <a href="https://github.com/MellTok/MellTok/releases"><img src="https://img.shields.io/github/v/release/MellTok/MellTok?style=flat-square&amp;label=Release&amp;color=cf3048" alt="Последний релиз"></a>
+  <a href="https://github.com/MellTok/MellTok/actions/workflows/build.yml"><img src="https://github.com/MellTok/MellTok/actions/workflows/build.yml/badge.svg?branch=main" alt="Статус сборки main"></a>
 </p>
-<p align="center"><sub>Интерфейс на компьютере и телефоне · демонстрационный каталог</sub></p>
 
-### Возможности
+<p align="center">Личная видеоплатформа для коротких роликов: умный поиск, персональные рекомендации и библиотека, доступная на всех устройствах.</p>
+
+## Интерфейс
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="desktop-red.png">
+    <img src="MellTok-interface.gif" width="900" alt="Демонстрация MellTok: лента и плеер, поиск, Shorts на телефоне">
+  </picture>
+</p>
+<p align="center"><sub>Демонстрационный каталог · <a href="desktop-red.png">ПК</a> · <a href="mobile-red.png">Телефон</a></sub></p>
+
+## Технологический стек
+
+<p>
+  <img src="https://img.shields.io/badge/Kotlin-24212b?style=flat-square&amp;logo=kotlin&amp;logoColor=A97BFF" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Spring%20Boot-24212b?style=flat-square&amp;logo=springboot&amp;logoColor=6DB33F" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/React-24212b?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-24212b?style=flat-square&amp;logo=typescript&amp;logoColor=71A7EF" alt="TypeScript">
+  <img src="https://img.shields.io/badge/PostgreSQL-24212b?style=flat-square&amp;logo=postgresql&amp;logoColor=7EAEDD" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Python-24212b?style=flat-square&amp;logo=python&amp;logoColor=FFD343" alt="Python">
+  <img src="https://img.shields.io/badge/Docker-24212b?style=flat-square&amp;logo=docker&amp;logoColor=2496ED" alt="Docker">
+</p>
+
+## Возможности
 
 | | |
 | --- | --- |
@@ -38,15 +53,21 @@ MellTok — личная видеоплатформа, которая объед
 | **Офлайн** | Просмотр заранее сохранённых видео |
 | **Управление** | Импорт из Telegram, ручная загрузка и контент-центр |
 
-### В разработке
+## Дорожная карта
 
-- **Автономная работа:** круглосуточное развёртывание без зависимости от ноутбука.
-- **Приложения:** удобная установка и работа на телефоне и компьютере.
-- **Экономная ИИ-обработка:** тяжёлые задачи выполняются отдельно от основного сервиса.
+| Этап | Результат | Статус |
+| --- | --- | --- |
+| **Версия 1.0.0** | Личный или закрытый запуск | ✅ Выпущено |
+| **31–38 · Облачный профиль** | Отдельный AI worker, безопасный импорт, очередь ИИ | ✅ В main |
+| **39 · Бюджетный стенд** | Нагрузочные тесты: 2 vCPU / 4 ГБ RAM | 🔴 Следующий |
+| **40–42 · Сервер и данные** | VPS, закрытый доступ, резервирование и перенос | ○ План |
+| **43–45 · Приложения и выпуск** | Проверка PWA, возможные установщики, следующая версия | ○ План |
+
+[Полная дорожная карта →](https://github.com/MellTok/MellTok/blob/main/docs/cloud-ai-plan.md)
 
 Выпуск [MellTok 1.0.0](https://github.com/MellTok/MellTok/releases/tag/v1.0.0) предназначен для локального или закрытого развёртывания. Открытый публичный запуск пока не заявлен.
 
-### Следите за проектом
+## Проект и контакты
 
 - [Telegram](https://t.me/MellTokMellTok) — новости, изменения и скриншоты.
 - [MellTok/MellTok](https://github.com/MellTok/MellTok) — репозиторий проекта.
