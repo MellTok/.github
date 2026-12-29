@@ -23,7 +23,7 @@
 MellTok — личная видеоплатформа, которая объединяет короткие видео в удобную медиатеку. Смотрите ролики в вертикальной ленте, находите интересные моменты и возвращайтесь к любимым видео.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MellTok/MellTok/main/docs/screenshots/desktop.png" width="800" alt="Демонстрационный интерфейс MellTok">
+  <img src="desktop.png" width="800" alt="Демонстрационный интерфейс MellTok">
 </p>
 
 ### Возможности
