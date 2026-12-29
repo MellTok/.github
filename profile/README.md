@@ -18,7 +18,9 @@
   <a href="https://github.com/MellTok/MellTok/actions/workflows/build.yml"><img src="https://github.com/MellTok/MellTok/actions/workflows/build.yml/badge.svg?branch=main" alt="Статус сборки main"></a>
 </p>
 
-<p align="center">Личная видеоплатформа для коротких роликов: умный поиск, персональные рекомендации и библиотека, доступная на всех устройствах.</p>
+<p align="center"><strong>MellTok — нарезки со стримов Меллстроя.</strong><br>Листайте Shorts, находите эпизоды по кадру или описанию и собирайте любимые моменты в коллекции.</p>
+
+[Запустить локально](https://github.com/MellTok/MellTok/blob/main/docs/development.md) · [Новости проекта](https://t.me/MellTokMellTok) · Публичный сайт пока недоступен. Видеозаписи в репозиторий не входят.
 
 ## Интерфейс
 
