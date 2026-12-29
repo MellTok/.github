@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MellTok/MellTok/main/web/public/mell.svg" width="100" alt="MellTok">
+  <img src="https://avatars.githubusercontent.com/u/375230874?s=200&amp;v=4" width="100" alt="MellTok">
 </p>
 
 <h1 align="center">MellTok</h1>
