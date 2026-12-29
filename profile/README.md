@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MellTok/MellTok/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-ff2960" alt="Выпуск 1.0.0"></a>
+  <a href="https://github.com/MellTok/MellTok/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-d92e36" alt="Выпуск 1.0.0"></a>
   <a href="https://github.com/MellTok/MellTok/actions/workflows/build.yml"><img src="https://github.com/MellTok/MellTok/actions/workflows/build.yml/badge.svg?branch=main" alt="Проверки сборки"></a>
 </p>
 
@@ -23,7 +23,7 @@
 MellTok — личная видеоплатформа, которая объединяет короткие видео в удобную медиатеку. Смотрите ролики в вертикальной ленте, находите интересные моменты и возвращайтесь к любимым видео.
 
 <p align="center">
-  <img src="desktop.png" width="800" alt="Демонстрационный интерфейс MellTok">
+  <img src="desktop-red.png" width="800" alt="Демонстрационный интерфейс MellTok">
 </p>
 
 ### Возможности
