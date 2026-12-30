@@ -79,6 +79,16 @@
 
 ## Проект и контакты
 
+<p align="center">
+  <a href="https://t.me/MellTokMellTok">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="MellTok-promo.png">
+      <img src="MellTok-promo.gif" width="700" alt="MellTok: &#1041;&#1086;&#1083;&#1100;&#1096;&#1077; &#1074;&#1080;&#1076;&#1077;&#1086; &#1074; MellTok">
+    </picture>
+  </a>
+</p>
+<p align="center"><sub>&#1055;&#1086;&#1082;&#1072; &#1089;&#1072;&#1081;&#1090; &#1075;&#1086;&#1090;&#1086;&#1074;&#1080;&#1090;&#1089;&#1103;, &#1085;&#1086;&#1074;&#1086;&#1089;&#1090;&#1080; &#1079;&#1072;&#1087;&#1091;&#1089;&#1082;&#1072; &#1074; Telegram.</sub></p>
+
 - [Telegram](https://t.me/MellTokMellTok) — новости, изменения и скриншоты.
 - [MellTok/MellTok](https://github.com/MellTok/MellTok) — репозиторий проекта.
 - [Руководство по запуску](https://github.com/MellTok/MellTok/blob/main/docs/runtime-guide.md) · [Для разработчиков](https://github.com/MellTok/MellTok/blob/main/docs/development.md)
