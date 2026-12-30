@@ -9,6 +9,7 @@
 <p align="center">
   <a href="https://github.com/MellTok/MellTok"><img src="button-source.svg" alt="Исходный код" height="42"></a>
   <a href="https://t.me/MellTokMellTok"><img src="button-telegram.svg" alt="Telegram" height="42"></a>
+  <a href="https://www.tiktok.com/@sloppy4249"><img src="button-tiktok.svg" alt="TikTok" height="42"></a>
   <img src="button-site.svg" alt="Сайт — скоро" height="42">
 </p>
 
@@ -90,6 +91,7 @@
 <p align="center"><sub>&#1055;&#1086;&#1082;&#1072; &#1089;&#1072;&#1081;&#1090; &#1075;&#1086;&#1090;&#1086;&#1074;&#1080;&#1090;&#1089;&#1103;, &#1085;&#1086;&#1074;&#1086;&#1089;&#1090;&#1080; &#1079;&#1072;&#1087;&#1091;&#1089;&#1082;&#1072; &#1074; Telegram.</sub></p>
 
 - [Telegram](https://t.me/MellTokMellTok) — новости, изменения и скриншоты.
+- [TikTok](https://www.tiktok.com/@sloppy4249) (@sloppy4249).
 - [MellTok/MellTok](https://github.com/MellTok/MellTok) — репозиторий проекта.
 - [Руководство по запуску](https://github.com/MellTok/MellTok/blob/main/docs/runtime-guide.md) · [Для разработчиков](https://github.com/MellTok/MellTok/blob/main/docs/development.md)
 - [Сообщить о проблеме](https://github.com/MellTok/MellTok/issues) · [Политика безопасности](https://github.com/MellTok/MellTok/security/policy)
